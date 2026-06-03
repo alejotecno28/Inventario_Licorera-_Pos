@@ -1,0 +1,1 @@
+<?php include __DIR__.'/../layouts/header.php'; include __DIR__.'/../layouts/sidebar.php'; ?><div class="content-wrapper"><section class="content"><div class="container-fluid mt-3"><h1>Productos</h1><table class="table table-bordered"><tr><th>ID</th><th>Nombre</th></tr></table></div></section></div><?php include __DIR__.'/../layouts/footer.php'; ?>

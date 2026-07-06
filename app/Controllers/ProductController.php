@@ -1,1 +1,0 @@
-<?php class ProductController{ public function index(){ $productos=[]; include __DIR__.'/../Views/products/index.php'; }}
